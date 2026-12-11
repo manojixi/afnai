@@ -1,0 +1,9 @@
+# Worker data: never commit. Ledgers, uploads and logs hold personal records once the app is used.
+data/*.db
+data/*.db-journal
+data/*.log
+uploads/
+*.pdf
+__pycache__/
+.venv/
+.DS_Store

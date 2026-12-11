@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block body %}
+{% set reds = b.findings|selectattr('level','equalto','red')|list %}
+<h1>{{ t("नतिजा", "Result") }}</h1>
+<p class="summary {{ 'bad' if reds else 'ok' }}">{% if reds %}{{ t(reds|length ~ " गम्भीर समस्या भेटियो। सही गर्नुअघि सच्याउन माग्नुहोस्।", reds|length ~ " serious problems. Ask for them to be corrected before you sign.") }}{% else %}{{ t("गम्भीर समस्या भेटिएन।", "No serious problems found.") }}{% endif %}</p>
+{% for f in b.findings %}
+<div class="finding {{ f.level }}"><div class="ne">{{ f.ne }}</div><div class="en">{{ f.en }}</div>{% if f.src %}<div class="src">आधार · Source: {{ f.src }}</div>{% endif %}</div>
+{% endfor %}
+<div class="saved">✓ {{ t("तपाईंको अभिलेखमा राखियो", "Saved to your record") }}<br><span class="hash">entry {{ row.seq }} · {{ row.created }} · sha256 {{ row.hash }}</span>
+{% if b.photos.offer_photo or b.photos.contract_photo %}<br><span class="hash">photos fingerprinted: {{ (b.photos.offer_photo or '')[:12] }} {{ (b.photos.contract_photo or '')[:12] }}</span>{% endif %}</div>
+{% if reds %}
+<h2>{{ t("उजुरीको मस्यौदा", "Complaint draft, for the Department's complaint desk or online complaint system") }}</h2>
+<div class="cx"><div><div class="cxh">नेपाली (मूल प्रति) · Nepali original, filed by the worker</div><pre class="complaint">{{ complaint }}</pre></div><div><div class="cxh">English translation</div><pre class="complaint">{{ complaint_en }}</pre></div></div>
+{% endif %}
+<p><a href="/">← मेरो अभिलेख · My record</a></p>
+{% endblock %}

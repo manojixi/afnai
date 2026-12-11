@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block body %}
+<h1>{{ t("तिरेको शुल्क लेख्नुहोस्", "Record a fee I paid") }}</h1>
+<p class="intro">{{ t("भर्ती शुल्क प्रायः नगदमा, रसिदबिना तिरिन्छ। कामदारको आफ्नै अभिलेखमा मिति र डिजिटल छापसहितको प्रविष्टि नै पहिलो प्रमाण हो। पछि बैंक भौचर वा कम्पनीको हस्ताक्षर भए यसलाई बलियो बनाउन सकिन्छ।", "Recruitment costs are usually paid in cash with no receipt. A dated, fingerprinted entry in the worker's own record is the first proof. With a bank voucher or agency signature it can be upgraded later.", br=True) }}</p>
+<p><a href="/fee?sample=1">{{ t("नमुना भर्नुहोस्", "Load a made-up sample") }}</a></p>
+<form method="post" enctype="multipart/form-data" class="stack">
+<label>{{ t("रकम (रु)", "Amount (NPR)") }}<input name="amount" inputmode="decimal" value="{{ '150000' if sample }}"></label>
+<label>{{ t("कसलाई तिर्नुभयो", "Paid to") }}<input name="paid_to" value="{{ 'Sub-agent in home district (sample)' if sample }}"></label>
+<label>{{ t("के का लागि", "For what") }}<input name="purpose" value="{{ 'Visa processing (as told)' if sample }}"></label>
+<label>{{ t("कसरी", "How") }}<select name="method"><option value="cash" {% if sample %}selected{% endif %}>नगद · cash</option><option value="bank">बैंक · bank transfer</option><option value="wallet">डिजिटल वालेट · wallet</option></select></label>
+<label>{{ t("मिति", "Date") }}<input type="date" name="date" value="{{ '2026-12-08' if sample }}"></label>
+<label>{{ t("गन्तव्य देश", "Destination") }}<select name="country">{% for c, d in DEST.items() %}<option value="{{c}}" {% if sample and c=='QA' %}selected{% endif %}>{{ d.ne }} · {{ d.en }}</option>{% endfor %}</select></label>
+<label>{{ t("रसिदको फोटो (भए)", "Receipt photo, if any") }}<input type="file" name="receipt" accept="image/*,application/pdf"></label>
+<button class="btn" type="submit">{{ t("अभिलेखमा राख्नुहोस्", "Save to my record") }}</button>
+</form>
+{% endblock %}

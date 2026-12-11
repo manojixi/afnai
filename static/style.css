@@ -1,0 +1,34 @@
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 -apple-system,"Noto Sans Devanagari",Helvetica,Arial,sans-serif;color:#1e293b;background:#f6f5f1}
+header{background:#7f1d1d;color:#fff;padding:14px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.brand{color:#fff;text-decoration:none;font-size:26px;font-weight:700}.brand small{font-size:13px;font-weight:400;opacity:.85;margin-left:8px}
+nav a{color:#fde68a;text-decoration:none;margin-left:16px;font-size:15px}
+main{max-width:880px;margin:0 auto;padding:24px}small{color:#64748b;font-weight:400;font-size:.8em}
+header small,.btn small{color:inherit;opacity:.85}
+h1{font-size:28px;margin:6px 0 10px}h2{margin-top:30px}.en{color:#475569}
+.hero{background:#fff;border-radius:14px;padding:22px 26px;border:1px solid #e7e2d6}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.btn{display:inline-block;background:#7f1d1d;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:17px;text-decoration:none;cursor:pointer}
+.btn.alt{background:#0f766e}.btn small{display:block;font-size:12px}
+table.cmp{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;margin:12px 0}
+.cmp th,.cmp td{padding:8px 10px;border-bottom:1px solid #eee;text-align:left;vertical-align:top}.cmp th{background:#fbfaf7}
+input,select{width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;font-size:15px;background:#fff}
+.stack label{display:block;margin:10px 0}
+.finding{border-left:6px solid;border-radius:8px;background:#fff;padding:12px 16px;margin:10px 0}
+.finding.red{border-color:#dc2626}.finding.amber{border-color:#d97706}.finding.green{border-color:#16a34a}
+.finding .ne{font-size:18px}.finding .en{color:#475569;font-size:14px}.src{color:#64748b;font-size:12px;margin-top:4px}
+.summary{padding:12px 16px;border-radius:10px;font-size:18px}.summary.bad{background:#fee2e2}.summary.ok{background:#dcfce7}
+.saved{background:#ecfeff;border:1px solid #a5f3fc;border-radius:10px;padding:12px 16px;margin:18px 0}
+.hash{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:#475569;word-break:break-all}
+pre.complaint{white-space:pre-wrap;background:#fff;border:1px dashed #94a3b8;border-radius:10px;padding:16px;font:15px/1.7 -apple-system,"Noto Sans Devanagari",sans-serif}
+.entry{background:#fff;border:1px solid #e7e2d6;border-radius:10px;padding:12px 16px;margin:10px 0}.kind{font-weight:600}
+.pill{display:inline-block;min-width:26px;text-align:center;border-radius:12px;color:#fff;padding:0 8px;margin-right:6px;font-size:13px}
+.pill.red{background:#dc2626}.pill.amber{background:#d97706}.pill.green{background:#16a34a}.pills a{margin-left:8px}
+.chain.ok{color:#166534}.chain.bad{color:#b91c1c}.muted{color:#64748b}
+footer{max-width:880px;margin:30px auto;padding:0 24px 30px;color:#64748b;font-size:13px}
+nav .lang{margin-left:22px;color:#fff;font-size:14px}nav .lang a{margin-left:0}
+.intro{color:#334155}.intro small{display:inline;font-size:.85em}
+.finding{display:flex;flex-direction:column}
+body.lang-en .finding .en{order:-1;font-size:18px;color:#1e293b}body.lang-en .finding .ne{font-size:14px;color:#475569}
+.cx{display:grid;grid-template-columns:1fr 1fr;gap:14px}.cxh{font-size:13px;color:#64748b;margin-bottom:4px}
+body.lang-en .cx > div:first-child{order:2}
+.cx pre.complaint{font-size:13.5px;margin:0}
+@media (max-width:760px){.cx{grid-template-columns:1fr}}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}{% block body %}
+<section class="hero">
+  <h1>{{ t("तपाईंको आफ्नै प्रति", "Your own copy") }}</h1>
+  <p class="intro">{{ t("बसाइँसराइको बाटोमा हरेक प्रणालीसँग कामदारबारे अभिलेख हुन्छ: विभागको श्रम स्वीकृति प्रणाली, गन्तव्य देशका भिसा र सम्झौता प्रणाली, म्यानपावर कम्पनीका फाइल। यो कामदारको आफ्नै प्रति हो।", "Every system in the migration corridor holds a record about the worker: the Department's permit system, the destination's visa and contract systems, the agency's files. This is the worker's own copy.", br=True) }}</p>
+  <div class="actions"><a class="btn" href="/check">{{ t("सम्झौता जाँच गर्नुहोस्", "Check my contract") }}</a>
+  <a class="btn alt" href="/fee">{{ t("तिरेको शुल्क लेख्नुहोस्", "Record a fee I paid") }}</a></div>
+</section>
+<h2>{{ t("मेरो अभिलेख", "My record") }}</h2>
+<p class="chain {{ 'ok' if ok else 'bad' }}">{% if ok %}✓ {{ t("अभिलेखका प्रविष्टिहरू एकअर्कासँग मिल्छन्; बीचमा कुनै प्रविष्टि बदलिएको छैन। हस्ताक्षर र बाहिरी पुष्टि अर्को चरणमा।", "Entries are consistent: no past entry has been edited in place. Signing and outside anchoring come next.") }}{% else %}✗ {{ t("अभिलेख बदलिएको छ", "Chain broken") }}{% endif %}</p>
+{% for r in rows|reverse %}
+<div class="entry">
+  <div class="kind">{% if r.kind == 'contract_check' %}सम्झौता जाँच · Contract check{% else %}शुल्क भुक्तानी · Fee paid{% endif %}</div>
+  {% set fs = r.body.findings %}
+  <div>{% if r.kind == 'contract_check' %}{{ DEST.get(r.body.contract.country,{}).get('en','') }} · {{ r.body.contract.job_title }} · {{ r.body.contract.agency }}
+       {% else %}NPR {{ '{:,.0f}'.format(r.body.amount_npr) if r.body.amount_npr is not none else r.body.amount }} → {{ r.body.paid_to }} · {{ r.body.method }} · {{ r.body.status }}{% endif %}</div>
+  <div class="pills">{% for lv in ['red','amber','green'] %}{% set n = fs|selectattr('level','equalto',lv)|list|length %}{% if n %}<span class="pill {{lv}}">{{ n }}</span>{% endif %}{% endfor %}
+  {% if r.kind == 'contract_check' %}<a href="/result/{{ r.seq }}">हेर्नुहोस् · view</a>{% endif %}</div>
+  <div class="hash">{{ r.created }} · sha256 {{ r.hash[:16] }}… ← {{ r.prev_hash[:8] }}…</div>
+</div>
+{% else %}<p class="muted">{{ t("अहिलेसम्म केही छैन।", "Nothing yet.") }}</p>{% endfor %}
+<p><a href="/record.json">{{ t("मेरो अभिलेख डाउनलोड गर्नुहोस् (खुला ढाँचा)", "Export my record (open format, W3C Verifiable Credentials shape)") }}</a></p>
+{% endblock %}

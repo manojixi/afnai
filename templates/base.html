@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ne"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>आफ्नै · Afnai</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body class="lang-{{ LANG }}">
+<header><a class="brand" href="/">{{ t("आफ्नै", "Afnai · the worker's own copy") }}</a>
+<nav><a href="/">{{ t1("मेरो अभिलेख","My record") }}</a><a href="/check">{{ t1("सम्झौता जाँच","Contract check") }}</a><a href="/fee">{{ t1("शुल्क अभिलेख","Fees") }}</a><a href="/register">{{ t1("इजाजतपत्र खोज","Licence lookup") }}</a><span class="lang">{% if LANG == "en" %}<a href="?lang=ne">नेपाली</a> · <b>English</b>{% else %}<b>नेपाली</b> · <a href="?lang=en">English</a>{% endif %}</span></nav></header>
+<main>{% block body %}{% endblock %}</main>
+<footer>{{ t("नमुना प्रणाली · नमुना केस मात्र · आफ्नैले कामदारलाई जानकारी मात्र दिन्छ; यसले कसैलाई भर्ती गर्दैन, शुल्क लिँदैन, क्रम मिलाउँदैन वा छनोट गर्दैन।", "Prototype · sample cases only · Afnai informs the worker; it never recruits, charges, ranks or selects anyone.") }}</footer>
+</body></html>

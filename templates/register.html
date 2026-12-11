@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block body %}
+<h1>{{ t("इजाजतपत्र खोज", "Is this agency licensed?") }}</h1>
+<form><input name="q" value="{{ q }}" placeholder="जस्तै 1470/074/75"> <button class="btn" type="submit">{{ t("खोज्नुहोस्", "Search") }}</button></form>
+{% if q %}{% if found %}<div class="finding green"><div class="ne">{{ q }} विभागको प्रकाशित सूचीमा भेटियो{% if name %} (OCR: {{ name }}){% endif %}।</div><div class="en">Found in the Department's published list{% if name %} (name as read by OCR: {{ name }}){% endif %}.</div></div>
+{% else %}<div class="finding amber"><div class="ne">{{ q }} यो नमुनाको {{ REG_N }} इजाजतपत्रको सूचीमा भेटिएन। पैसा तिर्नुअघि विभागबाट पुष्टि गर्नुहोस्।</div><div class="en">Not in this prototype's sample of {{ REG_N }} licences. Confirm with the Department before paying.</div></div>{% endif %}{% endif %}
+<p class="src">Source: Department of Foreign Employment, published list of licensed agencies' branch offices (PDF, Dec 2024), read by Nepali OCR: {{ REG_N }} licence numbers. Partial; a full version would read the Department's live register.</p>
+{% endblock %}

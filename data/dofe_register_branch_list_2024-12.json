@@ -1,0 +1,424 @@
+{
+ "source": "Department of Foreign Employment (Nepal), 'हाल सुचारु रहेका अनुमति प्राप्त वैदेशिक रोजगार व्यवसायी संस्थाका शाखा कार्यालयहरुको विवरण' (details of branch offices of licensed foreign employment agencies), PDF published Dec 2024",
+ "source_url": "https://dofe.gov.np/content/97/details-of-branch-offices-of-licensed-foreign/",
+ "method": "Scanned PDF read with Tesseract OCR (nep+eng); licence numbers matched by pattern; names may be truncated or missing. One entry with an impossible licence year was dropped.",
+ "count": 104,
+ "agencies": [
+  {
+   "licence_no": "1000/068/69",
+   "name": "HONESTY OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "1018/068/69",
+   "name": "GREEN TARA INTERNATIONAL"
+  },
+  {
+   "licence_no": "1060/073/74",
+   "name": "WHITE GLOVES INTERNATIONAL PVT."
+  },
+  {
+   "licence_no": "1064/073/74",
+   "name": ""
+  },
+  {
+   "licence_no": "1078/073/74",
+   "name": "SKY STAR RECRUITMENT PVT LTD"
+  },
+  {
+   "licence_no": "1090/073/74",
+   "name": "NEW ALFA HR SERVICES PVT. LTD"
+  },
+  {
+   "licence_no": "1092/073/74",
+   "name": "AL HAYA H.R. SOLUTION PVT. LTD"
+  },
+  {
+   "licence_no": "1102/073/74",
+   "name": "DK RIVER OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "1123/073/74",
+   "name": "LTD(ACCESS PARTNER MANPOWER PVT"
+  },
+  {
+   "licence_no": "1162/073/74",
+   "name": "KTM NEPAL"
+  },
+  {
+   "licence_no": "1189/073/74",
+   "name": "SUNLIGHT RECRUITMENT SERVICE"
+  },
+  {
+   "licence_no": "119/055/56",
+   "name": "ASIA LINK SERVICES PVT. LTD"
+  },
+  {
+   "licence_no": "1190/073/74",
+   "name": "BEST H. R. SOLUTIONS PVT. LTD"
+  },
+  {
+   "licence_no": "1192/073/74",
+   "name": "CONSULTANT EMPLOYMENT"
+  },
+  {
+   "licence_no": "1197/073/74",
+   "name": "SWIFT H.R. SOLUTION PVT.LTD"
+  },
+  {
+   "licence_no": "1253/074/75",
+   "name": "THE GLOBAL RECRUITMENT AGENCY"
+  },
+  {
+   "licence_no": "1275/074/75",
+   "name": "PVT. LTD.(EVEREST GLOBAL"
+  },
+  {
+   "licence_no": "1278/074/75",
+   "name": "GULF ASIA MANPOWER PVT.LTD"
+  },
+  {
+   "licence_no": "1329/074/75",
+   "name": "AL SHAHID OVERSEAS PVT.LTD"
+  },
+  {
+   "licence_no": "1352/074/75",
+   "name": "OMEGA INTERNATIONAL PVT. LTD"
+  },
+  {
+   "licence_no": "1360/074/75",
+   "name": ""
+  },
+  {
+   "licence_no": "1362/074/75",
+   "name": "BEST RECRUITMENT SERVICE P T. LTD"
+  },
+  {
+   "licence_no": "1363/074/75",
+   "name": ""
+  },
+  {
+   "licence_no": "1397/074/75",
+   "name": "TARGET H.R. SOLUTION PVT. LTD"
+  },
+  {
+   "licence_no": "1427/074/75",
+   "name": "PVT.LTD.(SNHR MANPOWER P LTD.)"
+  },
+  {
+   "licence_no": "1440/074/75",
+   "name": "MANPOWER SERVICES PVT.LTD.(JAYA"
+  },
+  {
+   "licence_no": "1453/074/75",
+   "name": "SARA KHASA HUMAN RESOURCE R"
+  },
+  {
+   "licence_no": "1470/074/75",
+   "name": "CONSULTANTS PVT. LTD"
+  },
+  {
+   "licence_no": "1481/074/75",
+   "name": "OVERSEAS PVT, LTD"
+  },
+  {
+   "licence_no": "1485/074/75",
+   "name": "FEWA H.R. SOLUTIONS PVT. LTD"
+  },
+  {
+   "licence_no": "1493/074/75",
+   "name": "WORLD SERVICE PVT. LTD"
+  },
+  {
+   "licence_no": "1533/078/79",
+   "name": "GOLDEN ACHIEVERS INTERNATIONAL"
+  },
+  {
+   "licence_no": "1535/078/79",
+   "name": "PVT.LTD. (BASNET AND GROUP HUMAN"
+  },
+  {
+   "licence_no": "1542/078/79",
+   "name": "RECRUITMENT PVT. LTD.(GLOBAL"
+  },
+  {
+   "licence_no": "1561/079/80",
+   "name": "LTD.(GOOD LUCK MANPOWER"
+  },
+  {
+   "licence_no": "1565/079/80",
+   "name": "R.K.H.R SOLUTIONS PVT.LTD"
+  },
+  {
+   "licence_no": "1577/079/80",
+   "name": "DIVINE POWER H.R. SOLUTION"
+  },
+  {
+   "licence_no": "1586/079/80",
+   "name": "HIMALAYAN GORKHA HR SOLUTION"
+  },
+  {
+   "licence_no": "1587/079/80",
+   "name": "SAAD OVERSEAS PVT.LTD"
+  },
+  {
+   "licence_no": "174/056/57",
+   "name": "CONSULTANT PVT.LTD"
+  },
+  {
+   "licence_no": "1857/079/80",
+   "name": "G.LOVERSEAS PVT.LTD)"
+  },
+  {
+   "licence_no": "247/058/59",
+   "name": "SA ERNATIONAL EMPLOYMENT"
+  },
+  {
+   "licence_no": "261/058/59",
+   "name": "SERVICES PVT. LTD"
+  },
+  {
+   "licence_no": "264/058/59",
+   "name": "SUPERB SOLUTION PVT. LTD"
+  },
+  {
+   "licence_no": "27/047/48",
+   "name": "EMPLOYMENT AGENCY NEPAL"
+  },
+  {
+   "licence_no": "297/058/59",
+   "name": "OVERSEAS SERVICE PVT. LTD"
+  },
+  {
+   "licence_no": "303/059/60",
+   "name": "INTERNATIONAL SERVICE"
+  },
+  {
+   "licence_no": "335/059/60",
+   "name": "TIGER OVERSEAS EMPLOYMENT PVT"
+  },
+  {
+   "licence_no": "352/059/60",
+   "name": "RAINBOW OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "359/059/60",
+   "name": "NABIL OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "396/060/61",
+   "name": "SAGUN OVERSEAS SERVICES PVT. LTD"
+  },
+  {
+   "licence_no": "406/060/61",
+   "name": "THE RIVER OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "426/060/61",
+   "name": "NEW S.V. INTERNATIONAL PVT. LTD"
+  },
+  {
+   "licence_no": "430/060/61",
+   "name": "CONSULTANCY PVT. LTD"
+  },
+  {
+   "licence_no": "443/060/061",
+   "name": "IMS MANPOWER PVT.LTD"
+  },
+  {
+   "licence_no": "508/061/62",
+   "name": "DAMARU RESOURCE PVT.LTD"
+  },
+  {
+   "licence_no": "542/061/62",
+   "name": "OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "562/062/63",
+   "name": "ROTARY OVERSEAS PVT, LTD"
+  },
+  {
+   "licence_no": "564/062/63",
+   "name": "RAKI INTERNATIONAL PVT. LTD"
+  },
+  {
+   "licence_no": "572/062/63",
+   "name": "SOUNDLINES RECRUITMENT (P.) LTD"
+  },
+  {
+   "licence_no": "576/062/63",
+   "name": "INTERNATIONAL SERVICE"
+  },
+  {
+   "licence_no": "619/063/064",
+   "name": "NASSER OUTSOURCING CONSULTANTS"
+  },
+  {
+   "licence_no": "625/063/64",
+   "name": "RED CORAL ASSOCIATES (P) LTD"
+  },
+  {
+   "licence_no": "628/063/64",
+   "name": "RESOURCE MANAGEMENT -PVT"
+  },
+  {
+   "licence_no": "647/063/64",
+   "name": "SHARON MANPOWER SERVICE LTD"
+  },
+  {
+   "licence_no": "661/063/64",
+   "name": "SUPPORT HUMAN RESORCES PVT.LTD"
+  },
+  {
+   "licence_no": "667/063/64",
+   "name": "HUMAN RESORCES PVT.LTD"
+  },
+  {
+   "licence_no": "684/063/64",
+   "name": "AMCON OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "689/063/064",
+   "name": "SUN LIGHT HUMAN RESORUCE PVT."
+  },
+  {
+   "licence_no": "690/063/64",
+   "name": "HUMAN RESOURCES PVT"
+  },
+  {
+   "licence_no": "731/064/65",
+   "name": "DYNAMIC GLOBAL H.R.PVT. LTD"
+  },
+  {
+   "licence_no": "734/064/65",
+   "name": "SAAN NEPAL PVT.LTD"
+  },
+  {
+   "licence_no": "742/064/065",
+   "name": "OUR DESTINY EMPLOYMENT SERVICES BVT"
+  },
+  {
+   "licence_no": "745/064/065",
+   "name": "ADVENTURE HUMAN RESOURCE P.LTD"
+  },
+  {
+   "licence_no": "748/064/065",
+   "name": "AL - ASMACS COMPANY PVT. LTD"
+  },
+  {
+   "licence_no": "751/064/065",
+   "name": "DUGA OVERSEAS INTERNATIONAL"
+  },
+  {
+   "licence_no": "761/064/065",
+   "name": "EMPLOYMENT SERVICE PVT"
+  },
+  {
+   "licence_no": "772/065/66",
+   "name": "R.B. OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "783/065/066",
+   "name": "PVT. LTD.(PUKAR INTERNATIONAL"
+  },
+  {
+   "licence_no": "792/065/066",
+   "name": "LIMCO OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "795/065/066",
+   "name": "RECRUITING AGENCY PVT.LTD"
+  },
+  {
+   "licence_no": "798/065/066",
+   "name": "MONTAGE OVERSEAS PVT.LTD"
+  },
+  {
+   "licence_no": "80/052/53",
+   "name": "SOS MANPOWER SERVICE PVT. LTD"
+  },
+  {
+   "licence_no": "800/065/66",
+   "name": "PRUDENTIAL OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "806/065/66",
+   "name": "MANPOWER SERVICE PVT"
+  },
+  {
+   "licence_no": "811/065/066",
+   "name": "AGENCY PVT. LTD"
+  },
+  {
+   "licence_no": "821/066/67",
+   "name": "SERVICE PVT.LTD"
+  },
+  {
+   "licence_no": "828/066/67",
+   "name": "SHALMANI OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "837/066/067",
+   "name": "WISE INTERNATIONAL NEPAL PVT.LTD"
+  },
+  {
+   "licence_no": "841/066/67",
+   "name": "DEWAN CONSULTANTS PVT.LTD"
+  },
+  {
+   "licence_no": "852/066/67",
+   "name": "GRACE OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "874/066/67",
+   "name": "JASMINE OVERSEAS PVT.LTD"
+  },
+  {
+   "licence_no": "883/067/068",
+   "name": "HAPPY NEPAL EMPLOYMENT PVT.LTD"
+  },
+  {
+   "licence_no": "884/067/68",
+   "name": "HUMAN RESOURCE PVT"
+  },
+  {
+   "licence_no": "888/067/68",
+   "name": "SERVICES PVT. LTD"
+  },
+  {
+   "licence_no": "889/067/68",
+   "name": "ORCHID OVERSEAS PVT. LD"
+  },
+  {
+   "licence_no": "91/053/54",
+   "name": "RAJ OVERSEAS PVT. LTD"
+  },
+  {
+   "licence_no": "911/067/68",
+   "name": "VICTORY NEPAL (P.) LTD"
+  },
+  {
+   "licence_no": "938/067/068",
+   "name": "MASS HUMAN RESOURCE PVT. LTD"
+  },
+  {
+   "licence_no": "948/067/068",
+   "name": "OVERSEAS PVT. LTD.)"
+  },
+  {
+   "licence_no": "952/067/68",
+   "name": "UNITED H. R. SOLUTION PVT, LTD"
+  },
+  {
+   "licence_no": "958/067/068",
+   "name": "ALZARAFA HUMAN RESOURCE"
+  },
+  {
+   "licence_no": "967/067/068",
+   "name": "LINK ON INTERNATIONAL PVT. LTD"
+  },
+  {
+   "licence_no": "983/067/068",
+   "name": "CONTINENTAL H.R.D. CONSULTANTS"
+  }
+ ]
+}

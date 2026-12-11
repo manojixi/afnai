@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% block body %}
+<h1>{{ t("सम्झौता जाँच", "Offer vs contract") }}</h1>
+<p class="intro">{{ t("तपाईंलाई जे भनिएको थियो र सही गर्न दिइएको सम्झौतामा जे लेखिएको छ, दुवै भर्नुहोस्। तोकिएका नियमले दुवैलाई एकअर्कासँग र कानुनसँग दाँज्छन्। कुनै विवरण कतै पठाइँदैन।", "Enter what you were promised and what the contract you are asked to sign says. Fixed rules compare them with each other and with the law. Nothing is sent anywhere.", br=True) }}</p>
+<p><a href="/check?sample=1">{{ t("नमुना केस भर्नुहोस्", "Load a made-up sample case") }}</a></p>
+<form method="post" enctype="multipart/form-data">
+<table class="cmp"><tr><th></th><th>{{ t("प्रस्ताव", "What you were told") }}</th><th>{{ t("सम्झौता", "What you are signing") }}</th></tr>
+{% for k, ne, en, kind in FIELDS %}
+<tr><td>{{ t(ne, en, br=True) }}</td>
+{% for side in ['offer','contract'] %}{% set v = pre[side].get(k,'') %}<td>
+{% if kind == 'country' %}<select name="{{side}}_{{k}}"><option value=""></option>{% for c, d in DEST.items() %}<option value="{{c}}" {% if v==c %}selected{% endif %}>{{ d.ne }} · {{ d.en }}</option>{% endfor %}</select>
+{% elif kind == 'provided' %}<select name="{{side}}_{{k}}"><option value=""></option><option value="employer" {% if v=='employer' %}selected{% endif %}>रोजगारदाताले दिने · employer provides</option><option value="self" {% if v=='self' %}selected{% endif %}>आफैं व्यवस्था · worker pays</option></select>
+{% elif kind == 'payer' %}<select name="{{side}}_{{k}}"><option value=""></option><option value="employer" {% if v=='employer' %}selected{% endif %}>रोजगारदाता · employer</option><option value="worker" {% if v=='worker' %}selected{% endif %}>कामदार · worker</option></select>
+{% else %}<input name="{{side}}_{{k}}" value="{{ v }}" {% if kind=='number' %}inputmode="decimal"{% endif %}>{% endif %}
+</td>{% endfor %}</tr>
+{% endfor %}
+<tr><td>{{ t("फोटो", "Photo (stored on the device running Afnai; only its fingerprint goes in the record)", br=True) }}</td><td><input type="file" name="offer_photo" accept="image/*,application/pdf"></td><td><input type="file" name="contract_photo" accept="image/*,application/pdf"></td></tr>
+</table>
+<button class="btn" type="submit">{{ t("जाँच गर्नुहोस् र अभिलेखमा राख्नुहोस्", "Check and save to my record") }}</button>
+</form>
+{% endblock %}
