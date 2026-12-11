@@ -2,7 +2,7 @@
 
 Every system in Nepal's labour-migration corridor holds a record about the worker: the Department of Foreign Employment's permit system, the destination's visa and contract systems, the recruitment agency's files. The worker is the only party without one.
 
-Afnai is a working prototype of that missing record. A worker going abroad can:
+Afnai is a working prototype of that missing record ([2½-minute demo, English and Nepali](https://youtu.be/4v7ICcsgZuc)). A worker going abroad can:
 
 - **check the contract against the offer.** Enter what you were promised and what the contract you are asked to sign says. Fixed rules compare the two and check both against the destination's labour law and Nepal's recruitment-fee rules. Every finding is in Nepali and English and cites its source.
 - **record fees paid.** Recruitment costs are mostly paid in cash without a receipt. A dated entry with an optional photo of any receipt (stored under its SHA-256 fingerprint) is a first record of what was paid, to whom and how.
